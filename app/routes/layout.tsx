@@ -1,7 +1,9 @@
 import { Link, Outlet } from "react-router";
-import * as classes from "./layout.css";
+
 import { LazyIcon } from "../components/LazyIcon";
 import { useState } from "react";
+
+import classes from "./layout.module.css";
 
 export default function Layout() {
   const [show, setShow] = useState(false);
